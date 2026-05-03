@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d52607e031fd718458bbf8dd2c358604, type: 3}
+  m_Name: QuestTest
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questName: Test
+  questDescription: This is a test.
+  questLevel: 0
+  objectives:
+  - description: Collect 2 Apples
+    target: {fileID: 11400000, guid: a28775e618521f04885be5be8bc04109, type: 2}
+    requiredAmount: 1
+  rewards:
+  - itemSO: {fileID: 11400000, guid: c13e79638572e5f45adacc312dc58689, type: 2}
+    quantity: 30
+  - itemSO: {fileID: 11400000, guid: e237de5f48861f24da334d3eea2291d3, type: 2}
+    quantity: 10

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72a6290a637b2e64486c21bf19d13df7, type: 3}
+  m_Name: Lily_FindSarahAndBilly
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 3f43dc5c2d635d94aa91ec8f434c7bb2, type: 2}
+    text: "There\u2019s one more thing I\u2019d like to ask.."
+  - speaker: {fileID: 11400000, guid: faa792fa65de7834980162e3e896aced, type: 2}
+    text: Sure, go ahead.
+  - speaker: {fileID: 11400000, guid: 3f43dc5c2d635d94aa91ec8f434c7bb2, type: 2}
+    text: "Billy and Sarah are running late, and I\u2019m worried. They went into
+      the forest. Could you go and look for them?"
+  options: []
+  offerQuestOnEnd: {fileID: 11400000, guid: 8cc07659e9852db488c26cc0c87a59fb, type: 2}
+  requiredCompletedQuests:
+  - {fileID: 11400000, guid: ae9cbd5bac2a83b45827d9f8933e6d76, type: 2}
+  turnInQuestOnEnd: {fileID: 0}
+  requiredNPCs: []
+  requiredLocations: []
+  requiredItems: []
+  removeAfterPlay: 1
+  removeTheseOnPlay: []
